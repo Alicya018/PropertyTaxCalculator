@@ -630,6 +630,7 @@ public class PropertyTaxCalculator extends Application {
                 "Made by Abass Bakie Sabo - 2425401106"
                         + "     |     Hilary Ampadu - 2425400906"
                         + "     |     Alhassan Jabir Baba - 2425403605"
+                        + "     |     Abdul-Rahman Muaz Bance - 2425400196"
         );
 
         developersText.getStyleClass().add("footer-text");
